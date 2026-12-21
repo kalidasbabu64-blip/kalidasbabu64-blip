@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Kalidas Babu S
 
-<!--
-**kalidasbabu64-blip/kalidasbabu64-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Full Stack Developer (fresher) from Tamil Nadu, India.
+I completed a Python Full Stack Development course at Uniq Technology.
 
-Here are some ideas to get you started:
+## Skills
+- Python, Django, Flask
+- HTML, CSS
+- SQL, MySQL
+- Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Project
+**Vehicle Health & Service Reminder System**
+A Django web application to manage vehicles and service history, with dashboard and email reminders for service, insurance, and pollution certificate expiry dates.
+https://github.com/kalidasbabu64-blip/Vehicle-Health-System
+
+## Connect
+LinkedIn: https://www.linkedin.com/in/kalidas-babu-32030630a
+
+Currently looking for an entry-level Python Full Stack Developer role in Tamil Nadu.
